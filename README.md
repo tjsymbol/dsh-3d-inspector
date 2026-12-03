@@ -1,6 +1,6 @@
 # 3D model preview for DeepSeek Harness
 
-A [DeepSeek Harness](https://github.com/deepseek-ai) plugin that adds a 3D
+A DeepSeek Harness plugin that adds a 3D
 model renderer to the workspace file preview.
 
 Click a `.glb`, `.gltf`, `.fbx`, `.obj`, `.stl` or `.ply` file in the workspace
