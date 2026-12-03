@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "3D 模型预览",
+    "description": "在工作区文件树中直接预览 glTF、FBX、OBJ、STL、PLY 模型，并播放模型动作。"
+  }
+}

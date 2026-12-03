@@ -1,0 +1,4 @@
+# 3D Inspector: view models and play their animations from the Harness Web sidebar.
+- insert:
+    - id: dsh-3d-inspector
+      name: '@local/dsh-3d-inspector'

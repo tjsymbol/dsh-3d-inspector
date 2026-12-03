@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "3D model preview",
+    "description": "Preview glTF, FBX, OBJ, STL and PLY models from the workspace and play their animation clips."
+  }
+}
